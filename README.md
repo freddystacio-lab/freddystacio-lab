@@ -1,83 +1,22 @@
-# 👋 Hola, soy Jorge Galleguillos
+# Jorge Galleguillos
 
-**Ingeniero en Informática** especializado en backend, integraciones y bases de datos.
-8+ años construyendo webservices, APIs y automatizaciones para empresas en Chile.
+**Ingeniero en Informática · Backend, integraciones y bases de datos**  
+Valparaíso, Chile
 
-📍 Valparaíso, Chile · 🔍 Buscando roles de **backend, integraciones, SaaS y automatización**
+Desde 2018 desarrollo y mantengo sistemas empresariales. Mi foco está en conectar aplicaciones, trabajar con datos y mantener servicios que ya están en uso. He trabajado con **.NET Framework (VB.NET y C#), SQL Server, Oracle PL/SQL y servicios SOAP/REST**. En mis proyectos personales uso también **ASP.NET Core, xUnit, Docker y PostgreSQL**.
 
-[![.NET](https://img.shields.io/badge/.NET-8%2F9-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
-[![Java](https://img.shields.io/badge/Java-17%2FSpring-ED8B00?logo=openjdk&logoColor=white)](https://spring.io/)
-[![SQL Server](https://img.shields.io/badge/SQL%20Server-2019-CC2927?logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-React-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+## Proyectos destacados
 
----
+| Proyecto | Qué puedes ver | Tecnologías |
+| --- | --- | --- |
+| [ERP Integrations API](https://github.com/freddystacio-lab/erp-integrations-api) | **Por dónde empezar.** Una API recibe órdenes de un ERP, evita duplicarlas y registra fallos para no perder trazabilidad. Incluye capturas de Swagger, pruebas y guía local. | C# · ASP.NET Core 8 · SQL Server · xUnit · Docker |
+| [VetLite / LiteCore](https://github.com/freddystacio-lab/litecore) | MVP de portafolio para una clínica veterinaria: agenda, inventario, ventas, caja y auditoría. Se prueba en local; no está listo para producción. | NestJS · Prisma · PostgreSQL · React |
+| [L’Oliva Notturna](https://github.com/freddystacio-lab/loliva-notturna) | Demo de un restaurante ficticio con carta trilingüe y reservas. PostgreSQL asigna las mesas en una sola transacción para evitar reservas duplicadas. | Next.js · Supabase · PostgreSQL · Playwright |
 
-## 🛠️ Lo que manejo
+También puedes ver [Mesas](https://github.com/freddystacio-lab/mesas), una demo para dividir cuentas y cerrar el día en un restaurante; [LiteClock](https://github.com/freddystacio-lab/LiteClock), un prototipo de registro de asistencia; y [Barber Shop](https://github.com/freddystacio-lab/barber-shop), una plantilla web reutilizable.
 
-| Categoría | Tecnologías |
-|---|---|
-| **Backend** | C# / .NET, Java / Spring Boot, PHP / Laravel, Node.js |
-| **Bases de datos** | SQL Server, PostgreSQL, Oracle PL/SQL, MySQL |
-| **Integraciones** | APIs REST, SOAP, ERP, web services |
-| **Frontend** | React, Angular, TypeScript |
-| **IA** | Claude Code, agentes de desarrollo, automatización con IA |
-| **Otros** | Docker, Git, CI/CD, Linux |
+## Cómo trabajo
 
----
+Antes de implementar, defino qué debe ocurrir cuando todo sale bien y qué hacer cuando falla un sistema externo. Documento cómo probar el flujo, uso asistentes de IA para explorar y acelerar tareas, y reviso el código y las pruebas antes de incorporar cambios.
 
-## 📂 Proyectos destacados
-
-### [LiteClock — Control de asistencia](https://github.com/freddystacio-lab/LiteClock)
-Registro de entrada y salida con **evidencia de identidad** (passkey, QR dinámico y PIN),
-cálculo de horas y extras por sede, modo offline y panel de supervisor.
-
-`React · Cloudflare Workers · D1 · WebAuthn · PWA · CI`
-
-### [L'Oliva Notturna — Restaurante](https://github.com/freddystacio-lab/loliva-notturna)
-Sitio **trilingüe** con reservas, carta PDF, QR descargables y panel administrativo.
-Anonimización de datos personales y políticas RLS en Supabase.
-
-`Next.js 16 · Supabase · PostgreSQL · Playwright`
-
-### [Mesas — Cuentas de restaurante](https://github.com/freddystacio-lab/mesas)
-Mapa de mesas, cuentas con productos del menú, división, propina, medios de pago
-y resumen del día. Montos en pesos chilenos.
-
-`React · Cloudflare D1 · Playwright · CI`
-
-### [LiteCore / VetLite — SaaS multi-rubro](https://github.com/freddystacio-lab/litecore)
-SaaS con auth, auditoría, agenda, inventario, cotizaciones, ventas y caja diaria.
-Arquitectura por capas, permisos por rol y suite de regresión.
-
-`NestJS 11 · Prisma · PostgreSQL · React`
-
-### [Barber Shop — Demo comercial](https://github.com/freddystacio-lab/barber-shop)
-Demo reutilizable para barberías, personalizable desde un único archivo de configuración.
-
-`Astro · TypeScript · Sitio estático`
-
----
-
-## 💼 Experiencia
-
-- **Sonda S.A.** (dic 2023 – jun 2026) — Webservices VB.NET, APIs y SQL Server.
-- **Deloitte** (mar 2022 – oct 2023) — Documentos dinámicos con OpenText Exstream.
-
----
-
-## 🤖 Cómo trabajo
-
-Uso **IA generativa como parte de mi flujo de desarrollo**: especifico, implemento y
-reviso con agentes, pero **cada decisión técnica y cada línea entregada es revisada por mí**.
-Casi todos mis proyectos documentan qué hizo la IA y cuál fue mi rol.
-
----
-
-## 📫 Contacto
-
-- **LinkedIn:** [añadir enlace]
-- **CV:** [añadir enlace]
-
----
-*Última actualización: noviembre 2026*
+Estoy buscando roles de **backend e integraciones**, remotos desde Chile o híbridos en la Región de Valparaíso.
